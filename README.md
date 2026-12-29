@@ -4,6 +4,8 @@
 
 VSCP level I syslog driver
 
+Copyright (C) 2000-2020 Ake Hedman, Grodans Paradis AB - MIT license.
+
 ## Manual as PDF
 
 The whole manual is available as a PDF:
