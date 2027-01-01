@@ -32,4 +32,4 @@ In the raw mode (flag bit 1) only the first frame is sent.
 | `common/syslogobj.cpp` | The UDP syslog server and the events. |
 
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB. MIT license.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB. MIT license.
